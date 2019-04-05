@@ -2,14 +2,16 @@ users:
 
 username
 code
-token
-token_expiration_date
 is_admin
+created_at
 
 
 transactions:
 type
 game_id
+amount
+created_at
+approved
 
 
 
