@@ -11,7 +11,7 @@ transactions:
 * game_id
 * amount
 * created_at
-* approved
+* is_approved
 
 
 
